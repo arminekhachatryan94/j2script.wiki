@@ -82,7 +82,7 @@ constructor(int num, boolean val) {
 ```
 
 ### Instance Variables
-A class' instance variables are variable declarations defined inside the class.
+A class' instance variables are variable declarations defined inside the class.  Instance variables are automatically private and require methods to modify or retrieve values.
 
 ### Method Declarations
 A class' method declarations start with an access modifier followed by the return type of the method.  The return type of the method can be any permitted type as well as void.  Next comes the method name followed by variable declarations enclosed in parentheses.  Finally the method's code is enclosed in curly braces.
