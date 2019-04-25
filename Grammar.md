@@ -2,7 +2,6 @@
 var is a variable name
 str is a string
 i is an int
-//Edit
 classname is class name
 methodname is a method name
 
@@ -16,12 +15,11 @@ returntype ::= type | void
 op ::= + | - | * | / | < | ==
 
 // might want to change.  Look at java grammar documentation
-exp ::= i | true | false | var |
+exp ::= i | true | false | var | str
         additive |
         new classname(exp*) |
         var.methodname(exp*) | // need to check if any exp void
         methodname(exp*)  // need to check if any exp void
-        str
  
 additive ::= multiplicative ( ('+' | '-') multiplicative)*
 
@@ -32,7 +30,7 @@ primary ::= i | var
 vardec ::= type var
 
 stmnt ::= exp; |
-	      return exp; |
+	  return exp; |
           return;
           break; |  
           println(exp); |
@@ -44,16 +42,14 @@ stmnt ::= exp; |
  
 access ::= public | private
 
-methoddef ::= access returntype methodname(vardec*) stmnt  // comma seperated vardecs
+methoddef ::= access returntype methodname(vardec*) stmnt  // comma separated vardecs
 
-instancedec ::= access vardec;
+classpart ::= constructor(vardec*) stmt |
+              vardec |
+              methoddef
 
 // can’t access instance variables with dot.  Need getters and setters.
-classdef ::= class classname [extends classname] {
-             instancedec*
-             constructor(vardec*) stmt
-             methoddef*
-             }
+classdef ::= class classname [extends classname] { classpart* }
 
 program ::= classdef* stmnt
 ```
