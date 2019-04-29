@@ -30,6 +30,7 @@ primary ::= i | var
 vardec ::= type var
 
 stmnt ::= exp; |
+          super(vardec*); |  // comma separated vardecs
 	  return exp; |
           return;
           break; |  
