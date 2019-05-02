@@ -64,10 +64,18 @@ while (true == false) {
 ```
 
 ## Classes
-Classes start with the __class__ keyword followed by the class' name.  Following this, the class' code is enclosed in curly braces.
+Classes start with the __class__ keyword followed by the class' name.  Afterwards if a class will be a child class the keyword __extends__ followed by the name of the inherited class.  Following this, the class' code is enclosed in curly braces.
 
 ``` java
+Non-inherited class
 class Foo {
+    ...
+}
+```
+
+``` java
+Inherited class
+class Bar extends Foo {
     ...
 }
 ```
