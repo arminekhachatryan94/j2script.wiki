@@ -12,7 +12,7 @@ To run tests
 mvn test
 ```
 
-To compile a program.
+To compile a program.  Not working yet
 ```
 mvn java:exec -Dexec.args="<input file>"
 ```
