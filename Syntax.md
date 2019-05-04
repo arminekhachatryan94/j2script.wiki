@@ -1,5 +1,5 @@
 ## Types
-int, boolean, string, and user defined classes are the permitted types in this language.
+int, boolean, string, and user defined classes are the permitted types in this language.  A generic type can be specified for generic classes which will be substituted for the appropriate type when a class is created.
 
 ## Expressions
 An expression can be an integer, a string, true, false, a variable, a binary expression, a new class, or a method call.
@@ -9,19 +9,25 @@ Binary expressions can use +, -, *, /, ==, and <.
 They cannot use <=, >, >=, &&, or ||.
 
 ### New Class
-A class is created with the __new__ keyword followed by the appropriate constructor for the class being created.
+A class is created with the __new__ keyword followed by the appropriate constructor for the class being created.  Between the class name and the parameters is a list of types surrounded by < and >.  These are used to specify the types if the class has generic types defined.  The < and > are required even if the class does not specify any generic types.
+#### Example 1
 ```
-new Foo();
+new Foo<>();
+```
+
+#### Example 2
+```
+new Foo<int, string>(var1, var2);
 ```
 
 ## Statements
 A statement can be an expression, return with or without a value, break, print, variable declaration, variable assignment, if, or while.  All statements must end with a semicolon.  To group multiple statements curly braces are used.  No semicolon is needed after the curly braces when grouping statements.
 
 ### Break
-A break statement terminates the loop it is found in.  A Break statement can only be used inside the code of a while statement.
+A break statement terminates the loop it is found in.  A B=break statement can only be used inside the code of a while statement.
 
 ### Print
-The print statement takes in an expressions and outputs it into the console.
+The print statement takes in an expression and outputs it into the console.
 
 ### Variable Declarations
 A variable declaration has a type followed by a name and then assigned a value or an expression.  Variables have to be assigned a value when they are created.  They can be reassigned later by stating the variable name and assigning it to a new value.  A variable cannot be void type nor can it be assigned a void type.
@@ -68,14 +74,28 @@ Classes start with the __class__ keyword followed by the class' name.  Afterward
 
 ``` java
 Non-inherited class
-class Foo {
+class Foo<> {
     ...
 }
 ```
 
 ``` java
 Inherited class
-class Bar extends Foo {
+class Bar<> extends Foo<> {
+    ...
+}
+```
+
+``` java
+Non-inherited generic class
+class List<A> {
+    ...
+}
+```
+
+``` java
+Generic Inherited class
+class Bar<A> extends Foo<A> {
     ...
 }
 ```
@@ -100,4 +120,10 @@ public int Foo(int Bar) {
     return 5;
 }
 ```
-A method with a non-void return type must return a value which is the same as the return type.
+A method must have a return.  For a method with a non-void return type the return must return a value which is the same as the return type.  For a method which returns void a blank return is used.
+``` java
+public void increment() {
+    sum = sum + 1;
+    return;
+}
+```
