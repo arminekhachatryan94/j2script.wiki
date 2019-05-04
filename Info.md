@@ -1,0 +1,33 @@
+### Introduction
+J2Script is a language which is supposed to be similar to Java in syntax and functionality.  We wanted to create a basic version of java that is powerful enough to allow us to complete our non-trivial features. This was mainly done to help us to better understand compilers without going too in-depth in learning a new language.  In doing so we chose Java as our compiler language and Javascript to be our target language. We also chose Javascript as our target language because we thought it would be interesting to be able to run our compiled programs in a browser.  We also liked the idea that since we are compiling to Javascript our language would be cross-platform and we would not have to compile for each target machine.
+
+### How to Use
+To compile the compiler clone the repository and run
+```
+mvn compile
+```
+
+To run tests
+```
+mvn test
+```
+
+To compile a program.
+```
+mvn java:exec -Dexec.args="<input file>"
+```
+This will output a .js file of the same name.
+
+### Features
+When creating J2Script we decided on three distinct features to implement:
+1. Class-based inheritance
+1. Access Modifiers
+1. Generics
+
+To implement the Class-Based Inheritance we decided not to use the Prototype system in Javascript.  This was done in order to learn more about how compilers might organize classes when there isn't a built-in system in the target language.
+
+### Limitations
+TODO
+
+### What would we do Different
+TODO
