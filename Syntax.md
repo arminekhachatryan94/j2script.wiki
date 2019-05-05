@@ -86,6 +86,8 @@ class Bar<> extends Foo<> {
 }
 ```
 
+Classes can have generic types which represent placeholder variables for the class.  To specify that a class is generic a generic type variable is place between the <> in the class declaration.  Generic type variables are typically one capital letter.  These generic variables are used in the body of the class definition as placeholders for another type.
+
 ``` java
 Non-inherited generic class
 class List<A> {
@@ -94,7 +96,7 @@ class List<A> {
 ```
 
 ``` java
-Generic Inherited class
+Inherited generic class
 class Bar<A> extends Foo<A> {
     ...
 }
