@@ -94,10 +94,27 @@ class List<A> {
     ...
 }
 ```
-
+``` java
+Inherited generic class
+class Bar<> extends Foo<A> {
+    ...
+}
+```
+``` java
+Inherited generic class
+class Bar<> extends Foo<string> {
+    ...
+}
+```
 ``` java
 Inherited generic class
 class Bar<A> extends Foo<A> {
+    ...
+}
+```
+``` java
+Inherited generic class
+class Bar<A> extends Foo<string> {
     ...
 }
 ```
