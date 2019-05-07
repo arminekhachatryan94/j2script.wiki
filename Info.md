@@ -27,7 +27,12 @@ When creating J2Script we decided on three distinct features to implement:
 To implement the Class-Based Inheritance we decided not to use the Prototype system in Javascript.  This was done in order to learn more about how compilers might organize classes when there isn't a built-in system in the target language.
 
 ### Limitations
-TODO
+1. No `this`
+1. Can only call a method on a variable
+1. Relatively few operators
+1. Cannot nest classes or methods
+1. No static methods
+1. No toplevel functions
 
 ### What would we do Different
 TODO
