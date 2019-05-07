@@ -16,7 +16,7 @@ returntype ::= type | void
 op ::= + | - | * | / | < | ==
 
 // might want to change.  Look at java grammar documentation
-exp ::= i | true | false | var | str
+exp ::= true | false | str
         additive |
         new classname<type*>(exp*) |
         var.methodname(exp*) | // need to check if any exp void
@@ -51,7 +51,7 @@ classpart ::= constructor(vardec*) stmt |
               methoddef
 
 // can’t access instance variables with dot.  Need getters and setters.
-classdef ::= class classname<T*> [extends classname<T*>] { classpart* }
+classdef ::= class classname<T*> [extends classname<Type*>] { classpart* }
 
 program ::= classdef* stmnt
 ```
