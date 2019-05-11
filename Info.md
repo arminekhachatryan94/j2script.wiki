@@ -14,7 +14,7 @@ mvn test
 
 To compile a J2Script program.  Not working yet
 ```
-mvn java:exec -Dexec.args="<input file>"
+mvn exec:java -Dexec.args="<input file>"
 ```
 This will output a .js file of the same name.
 
