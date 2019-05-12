@@ -1,13 +1,11 @@
 ```
 var is a variable name
-str is a string
 i is an int
 classname is class name
 methodname is a method name
 
 type ::= int | 
          boolean | 
-         string | 
          classname<type*> |   // types define the types the generic types will use
          T                    // Generic type
 
@@ -16,7 +14,7 @@ returntype ::= type | void
 op ::= + | - | * | / | < | ==
 
 // might want to change.  Look at java grammar documentation
-exp ::= true | false | str
+exp ::= true | false
         additive |
         new classname<type*>(exp*) |
         var.methodname(exp*) | // need to check if any exp void
