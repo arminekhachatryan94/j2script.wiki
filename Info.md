@@ -35,6 +35,6 @@ To implement the Class-Based Inheritance we decided not to use the Prototype sys
 1. No toplevel functions
 
 ### What would we do Different
-We would get our grammar closer to the final grammar earlier including adding generics.  Having to modify our grammar throughout the course of the project was a hassle since we had to go back and modify all our code each time.
+We would get our grammar closer to the final grammar earlier including adding generics.  Having to modify our grammar throughout the course of the project was a hassle since we had to go back and modify all our code each time. Looking back, an example of how we would attempt to get our grammar closer to the final grammar would be making literal examples of programs with our language, programs that should make sense. After doing so, take it through the full process and convert it into the target language. Any hiccups should be revealed through that process and it should make coding different aspects of the compiler smooth and straightforward.
 
 We would manage source control and branches better.  We were not organized with our branches and had several different iterations of out syntax floating around in different branches.  This cause confusion several times throughout the course of the project.
