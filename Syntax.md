@@ -1,5 +1,5 @@
 ## Types
-int, boolean, string, and user defined classes are the permitted types in this language.  A generic type can be specified for generic classes which will be substituted for the appropriate type when a class is created.
+int, boolean, and user defined classes are the permitted types in this language.  A generic type can be specified for generic classes which will be substituted for the appropriate type when a class is created.
 
 ## Expressions
 An expression can be an integer, a string, true, false, a variable, a binary expression, a new class, or a method call.
