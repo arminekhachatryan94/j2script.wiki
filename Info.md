@@ -35,4 +35,6 @@ To implement the Class-Based Inheritance we decided not to use the Prototype sys
 1. No toplevel functions
 
 ### What would we do Different
-TODO
+We would get our grammar closer to the final grammar earlier including adding generics.  Having to modify our grammar throughout the course of the project was a hassle since we had to go back and modify all our code each time.
+
+We would manage source control and branches better.  We were not organized with our branches and had several different iterations of out syntax floating around in different branches.  This cause confusion several times throughout the course of the project.
