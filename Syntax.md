@@ -127,6 +127,13 @@ constructor(int num, boolean val) {
     ...
 }
 ```
+If the class is extending another class __super__ must be called as the first statement in the constructor.  The parameters of __super__ must match with the parameters of the class' parent constructor.
+``` java
+constructor(int num, boolean val) {
+    super(num, val);
+    ...
+}
+```
 
 ### Instance Variables
 A class' instance variables are variable declarations defined inside the class.  Instance variables are automatically private and require methods to modify or retrieve values.
