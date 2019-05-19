@@ -12,11 +12,11 @@ To run tests
 mvn test
 ```
 
-To compile a J2Script program.  Not working yet
+To compile a J2Script program.
 ```
 mvn exec:java -Dexec.args="<input file>"
 ```
-This will output a .js file of the same name.
+This will output a .js file of the same name and will be located in src/main/java/output.
 
 ### Features
 When creating J2Script we decided on three distinct features to implement:
